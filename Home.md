@@ -6,8 +6,10 @@
 
 > _You dont need upload scripting or include, you can ignore it. Its just for compile and edit code._
 
-All done :)
+All done :)  
 Feel free to request anything.
 
-My Discord: Nathy#0666
-My Steam: https://steamcommunity.com/id/nathyzinhaa 
+
+***
+My Discord: Nathy#0666  
+My Steam: https://steamcommunity.com/id/nathyzinhaa
